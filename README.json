@@ -101,7 +101,7 @@
             "open_issues": 5,
             "owner": "pythops",
             "repo": "oryx",
-            "stars": 2617,
+            "stars": 2618,
             "topics": [
               "bpf",
               "ebpf",
@@ -286,7 +286,7 @@
             "open_issues": 16,
             "owner": "kunai-project",
             "repo": "kunai",
-            "stars": 1102,
+            "stars": 1103,
             "topics": [
               "ebpf",
               "linux",
@@ -340,7 +340,7 @@
             "open_issues": 54,
             "owner": "timsaya",
             "repo": "luci-app-bandix",
-            "stars": 1027,
+            "stars": 1028,
             "topics": [
               "bandwidth-monitor",
               "luci-app-bandix",
@@ -368,10 +368,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T00:58:44Z",
-                "open_issues": 110,
+                "open_issues": 111,
                 "owner": "kube-rs",
                 "repo": "kube",
-                "stars": 3873,
+                "stars": 3874,
                 "topics": [
                   "client",
                   "kubernetes",
@@ -471,7 +471,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:55:08.948Z",
+    "last_updated": "2026-11-29T11:02:58.199Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome eBPF 🐝 projects using aya-rs and Rust 🦀",
